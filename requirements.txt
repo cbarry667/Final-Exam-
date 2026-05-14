@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+httpx
+beautifulsoup4
+aiofiles
